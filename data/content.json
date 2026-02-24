@@ -1,0 +1,128 @@
+{
+    "profile": {
+        "name": "Vivian Nyssa Lucida",
+        "title": "UI Designer & Frontend Developer",
+        "about": "Saya adalah siswi SMKN 2 Surakarta jurusan Pengembangan Perangkat Lunak dan Gim (PPLG). Aktif dalam berbagai kegiatan pengembangan web dan desain antarmuka. Memiliki ketertarikan besar dalam menciptakan tampilan website yang menarik dan user-friendly. Selain itu, saya juga aktif dalam kegiatan sosial dan pengembangan diri.",
+        "school": "SMKN 2 Surakarta",
+        "class": "XI PPLG A",
+        "birthPlace": "Surakarta",
+        "birthDate": "14 April 2009",
+        "address": "Jl Punggawan, No 17, Punggawan, Banjarsari, Surakarta",
+        "hobbies": ["Menyanyi", "Berenang", "Kegiatan Sosial"]
+    },
+    "skills": [
+        {
+            "id": 1,
+            "name": "UI Design",
+            "icon": "fa-solid fa-paint-brush",
+            "level": 85,
+            "description": "Mahir dalam mendesain antarmuka pengguna yang menarik"
+        },
+        {
+            "id": 2,
+            "name": "HTML5",
+            "icon": "fa-brands fa-html5",
+            "level": 80,
+            "description": "Membangun struktur website yang rapi dan semantik"
+        },
+        {
+            "id": 3,
+            "name": "CSS3",
+            "icon": "fa-brands fa-css3-alt",
+            "level": 75,
+            "description": "Mendesain tampilan website yang responsif"
+        },
+        {
+            "id": 4,
+            "name": "JavaScript",
+            "icon": "fa-brands fa-js",
+            "level": 70,
+            "description": "Menambahkan interaktivitas pada website"
+        }
+    ],
+    "experiences": [
+        {
+            "id": 1,
+            "title": "Projek Aplikasi Pemesanan Tiket",
+            "description": "Mengembangkan aplikasi pemesanan tiket dengan fokus pada desain UI yang intuitif dan mudah digunakan. Bertanggung jawab dalam merancang antarmuka pengguna dan pengalaman pengguna.",
+            "role": "UI Designer",
+            "year": "2024"
+        },
+        {
+            "id": 2,
+            "title": "Pengembangan Website Profesional",
+            "description": "Membuat website profesional untuk berbagai kebutuhan, menggabungkan desain menarik dengan fungsionalitas yang optimal.",
+            "role": "Frontend Developer",
+            "year": "2024"
+        },
+        {
+            "id": 3,
+            "title": "UI/UX Design",
+            "description": "Cukup mahir dalam mendesain antarmuka pengguna, menciptakan tampilan yang estetis dan user-friendly untuk berbagai jenis aplikasi.",
+            "role": "UI Designer",
+            "year": "2023-Sekarang"
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "title": "Aplikasi Pemesanan Tiket",
+            "description": "Aplikasi untuk pemesanan tiket dengan desain UI yang modern dan mudah digunakan. Dilengkapi dengan fitur pemilihan kursi, pembayaran, dan riwayat pemesanan.",
+            "image": "assets/projects/tiket-app.jpg",
+            "technologies": ["UI Design", "HTML", "CSS", "JavaScript"],
+            "features": ["Desain Modern", "User Friendly", "Responsive"],
+            "liveLink": "#",
+            "githubLink": "#"
+        },
+        {
+            "id": 2,
+            "title": "Website Profesional",
+            "description": "Website profesional dengan tampilan elegan dan fungsionalitas lengkap. Cocok untuk berbagai kebutuhan bisnis dan personal.",
+            "image": "assets/projects/website-pro.jpg",
+            "technologies": ["UI Design", "HTML5", "CSS3", "JavaScript"],
+            "features": ["Desain Responsif", "Animasi Halus", "SEO Friendly"],
+            "liveLink": "#",
+            "githubLink": "#"
+        },
+        {
+            "id": 3,
+            "title": "Portofolio Design",
+            "description": "Desain portofolio pribadi dengan tampilan yang mencerminkan kepribadian dan keahlian dalam dunia desain UI.",
+            "image": "assets/projects/portfolio-design.jpg",
+            "technologies": ["UI Design", "Figma", "Adobe XD"],
+            "features": ["Estetis", "Modern", "Personal Branding"],
+            "liveLink": "#",
+            "githubLink": "#"
+        }
+    ],
+    "contact": {
+        "email": "vivian.nyssa@student.smkn2-solo.sch.id",
+        "phone": "+62 812 3456 7890",
+        "address": "Jl Punggawan, No 17, Punggawan, Banjarsari, Surakarta",
+        "instagram": "@viviannyssa",
+        "github": "viviannyssa"
+    },
+    "social": [
+        {
+            "name": "Instagram",
+            "icon": "fa-brands fa-instagram",
+            "url": "https://instagram.com/viviannyssa"
+        },
+        {
+            "name": "GitHub",
+            "icon": "fa-brands fa-github",
+            "url": "https://github.com/viviannyssa"
+        },
+        {
+            "name": "LinkedIn",
+            "icon": "fa-brands fa-linkedin",
+            "url": "https://linkedin.com/in/viviannyssa"
+        }
+    ],
+    "education": {
+        "school": "SMKN 2 Surakarta",
+        "major": "Pengembangan Perangkat Lunak dan Gim (PPLG)",
+        "class": "XI PPLG A",
+        "year": "2023 - Sekarang"
+    }
+}
